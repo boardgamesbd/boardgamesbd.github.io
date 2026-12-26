@@ -3197,3 +3197,22 @@ zetaglobal.net, 525, RESELLER
 metup.it, AJxF6R648a9M6CaTvK, RESELLER
 bidease.com, bidease_seller_19, RESELLER
 spinx.biz, 1373698900, RESELLER
+pubmatic.com, 168244, RESELLER, 5d62403b186f2ace
+adwmg.com, 159512, RESELLER, c9688a22012618e7
+lijit.com, 606973, RESELLER, fafdf38b16bf6b2b
+smaato.com, 1100059345, RESELLER, 07bcf65f187117b4
+bold-win.com, 1013, RESELLER, 71746737d0bab951
+appnexus.com, 17973, RESELLER, f5ab79cb980f11d1
+monetrix.ai, 10761, RESELLER
+media.net, 8CAXEGFDP, RESELLER
+start.io, 131192070, RESELLER
+bold-win.com, 1189, RESELLER, 71746737d0bab951
+bigo.sg, adidz3dyfp, RESELLER
+verve.com, 1008379, RESELLER, 0c8f5958fc2d6270
+e-planning.net, 79ded3cfca3d3b78, RESELLER, c1ba615865ed87b2
+sharethrough.com, SniqCOMC, RESELLER, d53b998a7bd4ecd2
+themediagrid.com, JVHG38, RESELLER, 9fac4a4a87c2a44f
+undertone.com, 4325, RESELLER
+my-cast.tv, 987033, RESELLER, 8c33fe1bd714ffd7
+xandr.com, 7353, RESELLER
+playdigo.com, 1965, RESELLER
